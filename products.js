@@ -749,8 +749,8 @@
       { id: 232, brand: "IKAD",  name: "SL 37647", category: "Keramik & Granit", size: "40x40", surface: "matt", image: "IKAD/SL 37647.png", description: "Keramik lantai motif bintang • 40 x 40 cm • Matt" },
       { id: 233, brand: "IKAD",  name: "SL 24647", category: "Keramik & Granit", size: "40x40", surface: "matt", image: "IKAD/SL 24647.png", description: "Keramik lantai motif bintang • 40 x 40 cm • Matt" },
       { id: 234, brand: "IKAD",  name: "SL 25598 D0", category: "Keramik & Granit", size: "40x40", surface: "matt", image: "IKAD/SL 25598 D0.jpg", description: "Keramik lantai • 40 x 40 cm • Matt" },
-      { id: 235, brand: "IKEMA", name: "LS 77646", category: "Keramik & Granit", size: "50x50", surface: "matt", image: "IKAD/LS 77646.png", description: "Keramik lantai anti slip hitam • 50 x 50 cm • Matt" },
-      { id: 236, brand: "IKEMA", name: "LS 75646", category: "Keramik & Granit", size: "50x50", surface: "matt", image: "IKAD/LS 75646.png", description: "Keramik lantai anti slip coklat • 50 x 50 cm • Matt" },
+      { id: 235, brand: "IKEMA", name: "LS 77646", category: "Keramik & Granit", size: "50x50", surface: "matt", image: "Ikeman/LS 77646.png", description: "Keramik lantai anti slip hitam • 50 x 50 cm • Matt" },
+      { id: 236, brand: "IKEMA", name: "LS 75646", category: "Keramik & Granit", size: "50x50", surface: "matt", image: "Ikema/LS 75646.png", description: "Keramik lantai anti slip coklat • 50 x 50 cm • Matt" },
       { id: 265, brand: "IKEMA", name: "XD 12663", category: "Keramik & Granit", size: "25x40", surface: "glossy", image: "Ikema/XD 12663.jpg", description: "Keramik dinding motif marmer krem • 25 x 40 cm • Glossy" },
         
       // ===== FORTRESS =====
