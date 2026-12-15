@@ -500,10 +500,7 @@
       { id: 128, brand: "General", name: "Tang Kombinasi", category: "Perkakas & Baut", size: "", surface: "", image: "baut/Tang Kombinasi.jpg", description: "Tang kombinasi multifungsi." },
       { id: 129, brand: "Iron Horse", name: "Dynabolt", category: "Perkakas & Baut", size: "", surface: "", image: "baut/Dynabolt.png", description: "Baut Beton Tanam Tembok.", sizes: ["8x40","8x65","10x50","10x65","10x97","12x60","12x75","12x129"] },
 
-      //{ id:130, brand: "Solid", name: "Kunci Solid Top Security Padlock 819 50 MM", category: "Kunci Gembok", size: "", surface: "", image: "Solid/Kunci Solid Top Security Padlock 819 50 MM.png", description: "Baut Tembok untuk pemasangan."},
       // laguna 
-
-
       { id: 177, brand: "LAGUNA", name: "Cararra Bianco", category: "Keramik & Granit", size: "25x40", surface: "glossy", image: "Laguna/Cararra Bianco.jpg", description: "Keramik dinding • 25 x 40 cm • Glossy Flat" },
       { id: 178, brand: "LAGUNA", name: "Springwood New Brown", category: "Keramik & Granit", size: "25x40", surface: "glossy", image: "Laguna/Springwood New Brown.jpg", description: "Keramik dinding • 25 x 40 cm • Glossy Flat" },
       { id: 179, brand: "LAGUNA", name: "Springwood New Grey", category: "Keramik & Granit", size: "25x40", surface: "glossy", image: "Laguna/Springwood New Grey.jpg", description: "Keramik dinding • 25 x 40 cm • Glossy Flat" },
