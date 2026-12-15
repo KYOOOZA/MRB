@@ -500,7 +500,7 @@
       { id: 128, brand: "General", name: "Tang Kombinasi", category: "Perkakas & Baut", size: "", surface: "", image: "baut/Tang Kombinasi.jpg", description: "Tang kombinasi multifungsi." },
       { id: 129, brand: "Iron Horse", name: "Dynabolt", category: "Perkakas & Baut", size: "", surface: "", image: "baut/Dynabolt.png", description: "Baut Beton Tanam Tembok.", sizes: ["8x40","8x65","10x50","10x65","10x97","12x60","12x75","12x129"] },
 
-      { id:130, brand: "Solid", name: "Kunci Solid Top Security Padlock 819 50 MM", category: "Kunci Gembok", size: "", surface: "", image: "Solid/Kunci Solid Top Security Padlock 819 50 MM.png", description: "Baut Tembok untuk pemasangan."},
+      //{ id:130, brand: "Solid", name: "Kunci Solid Top Security Padlock 819 50 MM", category: "Kunci Gembok", size: "", surface: "", image: "Solid/Kunci Solid Top Security Padlock 819 50 MM.png", description: "Baut Tembok untuk pemasangan."},
       // laguna 
 
 
